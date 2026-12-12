@@ -21,7 +21,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://gh.khws.io/git-third-party"
+Homepage = "https://docs.khws.io/git-third-party"
 Repository = "https://github.com/khwstolle/git-third-party"
 
 [tool.hatch.build.targets.wheel]
