@@ -18,17 +18,24 @@
     href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.36.0/dist/tabler-icons.min.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/bar/khws-bar.css">
 </head>
 
 <body>
 
+  <div class="khws-bar" data-khws-bar>
+    <div class="khws-bar-inner"></div>
+  </div>
+  <div class="party-strip" aria-hidden="true"></div>
+
   <header id="top" class="topbar">
     <div class="topbar__left">
-      <a href="#top" class="brand-mark" aria-label="git-third-party home">
-        <span class="brand-mark__pop" aria-hidden="true">🎉</span>
-        <span class="brand-mark__word">git<span class="brand-mark__hy brand-mark__hy--red">-</span>third<span
-            class="brand-mark__hy brand-mark__hy--yel">-</span>party</span>
-      </a>
+      <div class="khws-switch" data-khws-switch>
+        <button class="khws-switch-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Switch site">
+          <span>Git Third-Party</span>
+          <svg class="khws-switch-chevrons" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+        </button>
+      </div>
     </div>
     <div class="topbar__right">
       <a href="#install" class="btn btn--ghost btn--sm">Install</a>
@@ -1026,6 +1033,7 @@ for (const e of list()) {
   </footer>
 
   <script src="site.js" defer></script>
+  <script src="/bar/khws-bar.js" defer></script>
 </body>
 
 </html>

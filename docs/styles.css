@@ -132,11 +132,14 @@ body {
   position: relative;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0 0 auto 0;
+/* Sits under the khws.io bar and sticks to the top of the window once the bar
+ * has scrolled away. Its negative margin keeps it over the top of the page
+ * header, as when it was fixed to the window. */
+.party-strip {
+  position: sticky;
+  top: 0;
   height: 6px;
+  margin-bottom: -6px;
   background: linear-gradient(to right,
       var(--party-red) 0%, var(--party-red) 20%,
       var(--party-orange) 20%, var(--party-orange) 40%,
